@@ -1,0 +1,26 @@
+### Listar (debería devolver [])
+GET http://localhost:3000/tareas
+
+### Crear (crea una tarea nueva)
+POST http://localhost:3000/tareas
+Content-Type: application/json
+
+{
+  "titulo": "Aprender Node",
+  "completada": false
+}
+
+### Obtener por id (ajusta el id luego de crear)
+GET http://localhost:3000/tareas/1
+
+### Actualizar (ajusta id; cambia titulo/completada)
+PUT http://localhost:3000/tareas/1
+Content-Type: application/json
+
+{
+  "titulo": "Aprender Node.js",
+  "completada": true
+}
+
+### Eliminar (ajusta id)
+DELETE http://localhost:3000/tareas/1
